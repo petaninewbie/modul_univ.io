@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul Ajar Lengkap: Profil Universitas Negeri Jakarta (UNJ)</title>
+    <style>
+        :root {
+            --unj-green: #006b3f;
+            --unj-yellow: #f1c40f;
+            --dark-text: #2c3e50;
+            --bg-color: #f4f6f9;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        header {
+            background-color: var(--unj-green);
+            color: #ffffff;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 6px solid var(--unj-yellow);
+        }
+        nav {
+            background-color: #2c3e50;
+            display: flex;
+            justify-content: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: var(--unj-green);
+        }
+        section {
+            padding: 30px 40px;
+            border-bottom: 1px solid #eee;
+        }
+        h2 {
+            color: var(--unj-green);
+            border-left: 5px solid var(--unj-yellow);
+            padding-left: 15px;
+            margin-top: 0;
+        }
+        h3 {
+            color: #34495e;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 5px;
+        }
+        .info-box {
+            background-color: #e8f5e9;
+            border: 1px solid #c8e6c9;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+        .theory-box {
+            background-color: #e3f2fd;
+            border-left: 5px solid #2196f3;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 5px 5px 0;
+        }
+        .copy-box {
+            background-color: #fdfdfd;
+            border: 2px dashed #bdc3c7;
+            padding: 30px;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 1.05em;
+            color: #333;
+            white-space: pre-wrap;
+            border-radius: 5px;
+            height: 400px;
+            overflow-y: scroll;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: var(--unj-green);
+            color: white;
+        }
+        .quiz-card {
+            background: #fff9c4;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border-left: 4px solid var(--unj-yellow);
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>MODUL AJAR & PRAKTIK TIK</h1>
+        <p>Mendesain Dokumen Publikasi Institusi: Profil Universitas Negeri Jakarta (UNJ) dengan Google Docs</p>
+    </header>
+
+    <nav>
+        <a href="#materi">Materi Ajar</a>
+        <a href="#jobsheet">Jobsheet Praktik</a>
+        <a href="#konten">Draft Konten UNJ</a>
+        <a href="#evaluasi">Soal Evaluasi</a>
+    </nav>
+
+    <section id="materi">
+        <h2>I. Materi Ajar: Mendesain Profil Universitas</h2>
+        
+        <p>Profil universitas adalah dokumen publikasi yang dirancang untuk memperkenalkan identitas, nilai, dan keunggulan suatu institusi kepada publik. Sebuah profil institusi yang baik minimal memuat: Sejarah, Visi Misi & Tujuan, Nilai Dasar & Budaya Kerja, Struktur Akademik (Fakultas), serta Fasilitas & Kontak.</p>
+
+        <div class="theory-box">
+            <strong>Mengapa Menggunakan Google Docs?</strong><br>
+            Dalam dunia profesional, pembuatan dokumen jarang dilakukan sendirian. Google Docs dipilih karena mendukung <i>Autosave & Cloud Storage</i>, Kolaborasi <i>Real-time</i>, dan memiliki fitur layouting otomatis yang sangat presisi.
+        </div>
+
+        <h3>Teknik Layouting Utama di Google Docs</h3>
+        <ol>
+            <li><strong>Page Setup (Pengaturan Halaman):</strong> Menentukan ukuran "kanvas". Klik menu <b>File > Page setup</b>. Pilih kertas A4 dan atur Margin (Batas tepi) Atas, Bawah, Kiri, dan Kanan sesuai standar (misalnya 2,54 cm).</li>
+            <li><strong>Penggunaan Styles (Heading 1, 2, 3):</strong> Jangan membesarkan/menebalkan huruf manual untuk judul. Gunakan fitur <i>Styles</i> agar mesin mengenali struktur dokumen.
+                <ul>
+                    <li><b>Heading 1:</b> Untuk Judul Bab Utama.</li>
+                    <li><b>Heading 2:</b> Untuk Sub-bab.</li>
+                </ul>
+            </li>
+            <li><strong>Daftar Isi Otomatis (Table of Contents):</strong> Taruh kursor di halaman kosong, klik menu <b>Insert > Table of contents</b>. Daftar isi akan otomatis tercipta berdasarkan <i>Heading</i> yang kalian buat di langkah 2.</li>
+            <li><strong>Integrasi Gambar (Text Wrapping):</strong> Agar teks mengalir rapi di sekitar gambar, masukkan gambar (<b>Insert > Image</b>), klik gambar tersebut, lalu pilih ikon <b>Wrap text</b> di menu pop-up bawah gambar.</li>
+            <li><strong>Berbagi Dokumen (Share):</strong> Klik tombol biru <b>Share</b> di pojok kanan atas. Ubah akses menjadi <i>"Anyone with the link"</i>. Pilih mode <b>Viewer</b> jika hanya untuk dinilai guru, atau <b>Editor</b> jika untuk dikerjakan bersama kelompok.</li>
+        </ol>
+    </section>
+
+    <section id="jobsheet">
+        <h2>II. Modul Praktik (Jobsheet)</h2>
+        <div class="info-box">
+            <strong>Instruksi Praktik:</strong> Terapkan materi di atas! Susunlah data mentah di bagian III menjadi satu dokumen profil utuh (minimal 4 halaman) di Google Docs.
+        </div>
+        <ol>
+            <li>Buat file baru di Google Docs. Beri nama file: <b>Tugas_ProfilUNJ_NamaKalian</b>.</li>
+            <li>Atur kertas menjadi <b>A4</b> dengan margin <b>2.54 cm</b> di semua sisi.</li>
+            <li>Terapkan <b>Heading 1</b> untuk judul utama (SEJARAH, VISI MISI, TUJUAN, dll) dan <b>Heading 2</b> untuk sub-judul.</li>
+            <li>Buat <b>Daftar Isi Otomatis</b> di halaman ke-2 (setelah halaman cover).</li>
+            <li>Cari logo UNJ di internet, sisipkan di halaman cover. Sisipkan juga minimal 1 foto kegiatan/gedung kampus di dalam teks menggunakan teknik <b>Wrap Text</b>.</li>
+            <li>Ubah daftar 8 Fakultas menjadi format <b>Tabel</b> yang rapi dan beri warna pada baris judul tabel (Header).</li>
+            <li>Kirimkan <i>link</i> dokumen kalian ke guru dengan akses <b>Viewer</b>.</li>
+        </ol>
+    </section>
+
+    <section id="konten">
+        <h2>III. Draft Konten Lengkap (Siap Copy-Paste)</h2>
+        <p><i>Salin seluruh teks di dalam kotak ini ke Google Docs kalian untuk mulai memformat:</i></p>
+        <div class="copy-box">
+PROFIL UNIVERSITAS NEGERI JAKARTA (UNJ)
+
+BAB I: SEJARAH SINGKAT
+Universitas Negeri Jakarta (UNJ) didirikan pada tahun 1964 dengan nama awal Institut Keguruan dan Ilmu Pendidikan (IKIP) Jakarta. Sebagai salah satu kampus pendidikan tertua di Indonesia, lembaga ini secara resmi bertransformasi menjadi Universitas Negeri Jakarta pada tanggal 4 Agustus 1999 melalui Keputusan Presiden RI No. 093/1999. Perubahan ini memungkinkan UNJ untuk menyelenggarakan program kependidikan maupun non-kependidikan secara komprehensif.
+
+BAB II: VISI, MISI, DAN TUJUAN
+
+Visi
+UNJ memiliki visi menjadi universitas berkelas dunia yang unggul dalam bidang kependidikan, sains, teknologi, dan humaniora.
+
+Misi
+UNJ memiliki misi:
+1. Menyelenggarakan pendidikan tinggi yang unggul dan berdaya siang internasional dalam memajukan perkembangan intelektual dan kesejahteraan masyarakat;
+2. Melaksanaan penelitian yang inovatif, bereputasi, dan berguna bagi kemaslahatan manusia;
+3. Melaksanakan pengabdian kepada masyarakat yang berdampak kepada masyarakat lokal, nasional, regional, dan global;
+4. Mengembangkan inovasi dan keunggulan dalam bidang kependidikan yang bereputasi internasional;
+5. Mengembangkan dan menerapkan tata kelola yang baik dan mampu beradaptasi dan bersinergi dengan lingkungan secara berkelanjutan; dan
+6. Melaksanakan kerja sama nasional dan internasional yang bermutu, berkelanjutan, dan berdampak terhadap pengembangan kualitas Pendidikan dan sumber daya.
+
+Tujuan
+UNJ memiliki tujuan:
+1. Mewujudkan pendidikan dan pembelajaran yang unggul serta bereputasi untuk lulusan yang memiliki keunggulan dan berdaya saing;
+2. Terintegrasinya pengembangan ilmu pengetahuan melalui penelitian dan inovasi yang berkontribusi terhadap penyelesaian masalah di masyarakat;
+3. Terwujudnya kegiatan pengabdian yang memberdayakan masyarakat secara inovatif dan berkelanjutan;
+4. Terbangunnya sumber daya manusia dan budaya akademik yang mendukung pengembangan ilmu pengetahuan, seni, dan teknologi;
+5. Menghasilkan jejaring yang melibatkan masyarakat, sivitas akademika, industri, dan media di tingkat nasional maupun internasional; dan
+6. Terwujudnya tata Kelola universitas transparan dan akuntabel dalam pelaksanaan otonomi perguruan tinggi.
+
+BAB III: NILAI DASAR DAN BUDAYA KERJA
+
+Nilai Dasar
+UNJ memiliki nilai dasar:
+1. Pancasila;
+2. Ilmiah;
+3. Bermanfaat;
+4. Berkelanjutan; dan
+5. Kesetaraan.
+
+Budaya Kerja
+UNJ memiliki budaya kerja yang meliputi:
+1. Integritas;
+2. Unggul;
+3. Profesional;
+4. Kreatif;
+5. Inovatif;
+6. Kolaboratif; dan
+7. Entrepreneurial.
+
+BAB IV: FAKULTAS DAN PROGRAM AKADEMIK
+Saat ini, Universitas Negeri Jakarta mengelola 8 Fakultas utama:
+- Fakultas Ilmu Pendidikan (FIP)
+- Fakultas Bahasa dan Seni (FBS)
+- Fakultas Matematika dan Ilmu Pengetahuan Alam (FMIPA)
+- Fakultas Ilmu Sosial (FIS)
+- Fakultas Teknik (FT)
+- Fakultas Ilmu Keolahragaan (FIK)
+- Fakultas Ekonomi (FE)
+- Fakultas Pendidikan Psikologi (FPPsi)
+
+BAB V: FASILITAS KAMPUS DAN KONTAK
+Guna mendukung kegiatan belajar mengajar, UNJ menyediakan berbagai fasilitas modern di area kampus:
+- Gedung Rektorat & Layanan Terpadu (Gedung Dewi Sartika)
+- UPT Perpustakaan dengan koleksi digital dan literatur internasional
+- Gelanggang Olahraga (GOR) berstandar nasional untuk pembinaan atlet
+- Asrama Mahasiswa di lingkungan kampus
+- Laboratorium Riset Terintegrasi untuk Fakultas Sains dan Teknik
+
+Informasi Kontak:
+Alamat: Jl. Rawamangun Muka, RT.11/RW.14, Rawamangun, Kota Jakarta Timur, DKI Jakarta.
+Website Resmi: www.unj.ac.id
+Email: humas@unj.ac.id
+        </div>
+    </section>
+
+    <section id="evaluasi">
+        <h2>IV. Instrumen Penilaian (Soal Evaluasi)</h2>
+        
+        <div class="quiz-card">
+            <strong>1. Soal Pilihan Ganda (PG)</strong><br>
+            Untuk memastikan mesin Google Docs dapat mendeteksi judul bab dan secara otomatis membuatkannya ke dalam <i>Table of Contents</i> (Daftar Isi), fitur formatting apa yang WAJIB kita gunakan pada teks judul bab tersebut?<br>
+            A. Font Size (Ukuran Huruf) diperbesar<br>
+            B. Bold (Cetak Tebal)<br>
+            C. Styles (Heading 1 atau 2)<br>
+            D. Text Color (Warna Teks)
+        </div>
+
+        <div class="quiz-card">
+            <strong>2. Soal Pilihan Ganda (PG)</strong><br>
+            Berdasarkan materi ajar yang telah kalian baca, langkah apa yang tepat jika kita ingin gambar/logo UNJ tidak menabrak teks paragraf, melainkan teks mengalir rapi di sebelah gambar?<br>
+            A. Klik kanan gambar > Delete<br>
+            B. Klik gambar > Pilih opsi "Wrap Text"<br>
+            C. Menu Insert > Table<br>
+            D. Menu Format > Line Spacing
+        </div>
+
+        <div class="quiz-card">
+            <strong>3. Pilihan Ganda Kompleks (PGK)</strong><br>
+            Berdasarkan draft profil Universitas Negeri Jakarta, pilihlah 3 jawaban yang merepresentasikan <b>Budaya Kerja</b> institusi tersebut!<br>
+            <input type="checkbox"> Kreatif<br>
+            <input type="checkbox"> Kolaboratif<br>
+            <input type="checkbox"> Individualistis<br>
+            <input type="checkbox"> Ilmiah<br>
+            <input type="checkbox"> Entrepreneurial
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 Modul Ajar Digital Lengkap | Simulasi Praktik TIK: Profil Universitas Negeri Jakarta
+    </footer>
+</div>
+
+</body>
+</html>
